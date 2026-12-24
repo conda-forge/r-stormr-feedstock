@@ -3,7 +3,7 @@
 
 package:
   name: r-stormr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4eb80bb1f7e9cb26445d801b241d89e6afda32b1d4842f4dfc4a35959e765332
 
 build:
-  number: 0
+  number: 1
   # TODO: uncomment generic and remove skip once in feedstock
   # see https://github.com/conda-forge/staged-recipes/issues/30775
   # noarch: generic
